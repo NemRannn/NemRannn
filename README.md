@@ -4,7 +4,7 @@
 <div align="center">
 
 <h2 style="color:#00ffff; font-weight:900;">
-🌐 https://autofarmcoc.shop/
+🌐 [https://autofarmcoc.shop/](https://cocfarmbot.com/)
 </h2>
 
 </div>
